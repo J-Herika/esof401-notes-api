@@ -1,0 +1,12 @@
+.git
+.github
+__pycache__
+*.log
+.pytest_cache
+.venv
+.env
+.DS_Store
+grafana
+loki
+prometheus
+README.md
