@@ -6,8 +6,8 @@ from datetime import datetime, timezone
 from flask import Flask, jsonify, request
 from prometheus_flask_exporter import PrometheusMetrics
 
-STUDENT_NAME = os.getenv("STUDENT_NAME", "YOUR_FULL_NAME")
-STUDENT_ID = os.getenv("STUDENT_ID", "YOUR_STUDENT_ID")
+STUDENT_NAME = os.getenv("STUDENT_NAME", "Jamal Abdelnasir Hammad Ahmed")
+STUDENT_ID = os.getenv("STUDENT_ID", "20232022057")
 LOG_FILE = os.getenv("LOG_FILE", "app.log")
 
 

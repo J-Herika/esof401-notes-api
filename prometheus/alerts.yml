@@ -1,0 +1,11 @@
+groups:
+  - name: notes_api_alerts
+    rules:
+      - alert: HighErrorRate
+        expr: rate(flask_http_request_total{status="500"}[1m]) > 0
+        for: 10s
+        labels:
+          severity: warning
+        annotations:
+          summary: "HTTP 500 errors detected on Notes API"
+          description: "At least one HTTP 500 response occurred within the last minute."
