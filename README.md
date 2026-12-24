@@ -175,30 +175,25 @@ One thing I learned from this project is that getting each service to start is n
 
 ## Screenshots
 
-I will add screenshots here as evidence of the running project.
+here are the screenshots of the running project.
 
-<!-- Add your screenshots to a folder named screenshots in the repository, then replace the placeholders below. -->
-![Docker](screenshots/02_docker_ps)
-![Health endpoint](screenshots/02b_health_endpoint)
+![Docker](screenshots/02_docker_ps.png)
+![Health endpoint](screenshots/02b_health_endpoint.png)
 
 ### 1. Grafana dashboard
 
-<!-- Save the screenshot as screenshots/grafana-dashboard.png -->
 ![Grafana dashboard](screenshots/05_grafana_dashboard.png)
 
 ### 2. Logs in Grafana Explore (Loki)
 
-<!-- Save the screenshot as screenshots/loki-logs.png -->
 ![Application logs in Grafana Explore](screenshots/06_loki_all_logs.png)
 [Application logs in Grafana Explore](screenshots/06b_loki_error_filter)
 ### 3. Successful GitHub Actions run
 
-<!-- Save the screenshot as screenshots/github-actions.png -->
 ![GitHub Actions workflow](screenshots/01_github_actions.png)
 
 ### 4. Prometheus targets or metrics
 
-<!-- Save the screenshot as screenshots/prometheus.png -->
 ![Prometheus metrics](screenshots/03_prometheus_targets.png)
 ![Prometheus metrics](screenshots/04_prometheus_alert)
 ---
